@@ -1,6 +1,6 @@
-# 🎓 Student Learning Management System Database
+# Student Learning Management System Database
 
-## 📌 Overview
+## Overview
 The **Student Learning Management System (SLMS)** is a relational database system designed to manage and organize academic activities between students and teachers. It supports course enrollment, content submission, grading, and tagging of academic content.
 
 This project demonstrates a full database design process including:
@@ -10,7 +10,7 @@ This project demonstrates a full database design process including:
 
 ---
 
-## 🎯 Objectives
+## Objectives
 The main objectives of this project are:
 - To design a structured relational database for academic management
 - To ensure proper relationships between entities such as students, teachers, courses, and content
@@ -19,7 +19,7 @@ The main objectives of this project are:
 
 ---
 
-## 🧱 Database Design
+## Database Design
 
 This project follows a structured database design approach:
 
@@ -40,7 +40,7 @@ This project follows a structured database design approach:
 
 ---
 
-## 🗂️ Database Structure
+## Database Structure
 
 ### Core Tables:
 - **Users** – Stores all system users (students and teachers)
@@ -55,7 +55,7 @@ This project follows a structured database design approach:
 
 ---
 
-## 🔗 Relationships
+## Relationships
 - One Teacher → Many Courses
 - One Student → Many Content submissions
 - Many Students ↔ Many Courses (via Student_Course)
@@ -64,7 +64,7 @@ This project follows a structured database design approach:
 
 ---
 
-## 📁 Project Files
+## Project Files
 
 - `schema.sql` → Database table creation scripts
 - `data.sql` → Sample data insertion scripts
@@ -74,7 +74,7 @@ This project follows a structured database design approach:
 
 ---
 
-## 📊 Key SQL Features Demonstrated
+## Key SQL Features Demonstrated
 
 This project includes the use of:
 
@@ -95,7 +95,7 @@ This project includes the use of:
 
 ---
 
-## 🧪 Example Query Use Cases
+## Example Query Use Cases
 
 - Retrieve students and their tagged content locations
 - Analyze submission records by year
@@ -104,7 +104,7 @@ This project includes the use of:
 
 ---
 
-## 📷 Diagrams
+## Diagrams
 
 ### Conceptual Data Model
 ![Conceptual Model](01_conceptual_model.png)
@@ -113,24 +113,3 @@ This project includes the use of:
 ![Physical Model](02_physical_model.png)
 
 ---
-
-## 🚀 What I Learned
-
-Through this project, I gained hands-on experience in:
-- Designing relational databases from scratch
-- Converting conceptual models into physical schemas
-- Writing complex SQL queries for real-world scenarios
-- Ensuring data integrity using constraints
-- Structuring a full database system project
-
----
-
-## 👨‍💻 Author
-Developed by: Pei Er
-Field: Information Technology / Database Systems  
-GitHub: (https://github.com/peieroon22-dev)
-
----
-
-## 📌 Note
-This project is intended for academic and portfolio demonstration purposes, showcasing relational database design and SQL development skills.
